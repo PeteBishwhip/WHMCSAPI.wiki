@@ -20,3 +20,5 @@ WHMCS is the market leader in web hosting billing and automation and offers the 
 automation platform for web hosting companies on the market today. Designed specifically for the Web
 Hosting, ISP and WISP industries, no other billing software comes close to providing the features,
 flexibility, and functionality that WHMCS includes.
+
+[Click here to go to WHMCS.com and get your license!](https://www.whmcs.com/members/aff.php?aff=40067)
