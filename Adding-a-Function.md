@@ -38,7 +38,7 @@ class AddCredit
 All **four** of the above attributes should be present:
 | Parameter               | Type    | Description                                                                                                                                             |
 |:------------------------|:--------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| $action                 | string  | The name os the class or API function being called.                                                                                                     |
+| $action                 | string  | The name of the class or API function being called.                                                                                                     |
 | ATTRIBUTES              | array   | All attributes that the function can support.                                                                                                           |
 | REQUIRED_ATTRIBUTES     | array   | Any attributes which must be specified before execute.                                                                                                  |
 | ADDITIONAL_REQUIREMENTS | array   | Not necessarily required, but must adhere to specific requirements if set. e.g. array, datetime, date, ipaddress, email or an array of accepted strings |
